@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descripción breve de tu sitio web para SEO">
+  <meta name="author" content="Tu Nombre">
+  <meta name="keywords" content="palabra1, palabra2, palabra3">
+  <link rel="stylesheet" href="index.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+
+  <!-- Título de la pestaña -->
+  <title>Mi Página Web</title>
+
+  <!-- Icono de la pestaña -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER: Encabezado -->
+<header>
+  <div class="logo">Título de tu sitio</div>
+  
+  <!-- Botón hamburguesa con Boxicons -->
+  <button id="menu-toggle">
+    <i class='bx bx-list-ul'></i>
+  </button>
+  
+  <nav id="menu">
+    <ul>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Acerca de</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#reservar" class="btn-reservar">Reservar</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- MAIN: Contenido principal -->
+  <main>
+    <section id="inicio">
+      <h1>Bienvenido a Mi Página</h1>
+      <p>Este es un texto de ejemplo para la portada de la web.</p>
+      <button>Conoce más</button>
+    </section>
+
+     <section id="nosotros">
+  <div class="nosotros-contenedor">
+    <div class="nosotros-texto">
+      <h2>Sobre Nosotros</h2>
+      <p>Aquí puedes contar la historia de tu empresa o proyecto.</p>
+    </div>
+    <div class="nosotros-imagen">
+      Imagen
+    </div>
+  </div>
+</section>
+
+
+    <section id="servicios">
+      <h2 class="titulo-servicios">Nuestros Servicios</h2>
+      <div class="contenedor-servicios">
+        <article><h3>Servicio 1</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 2</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 3</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 4</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 5</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 6</h3><p>Descripción breve del servicio.</p></article>
+        <article><h3>Servicio 7</h3><p>Descripción breve del servicio.</p></article>
+      </div>
+    </section>
+
+   
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <form action="enviar.php" method="POST">
+    <input type="text" name="nombre" placeholder="Tu nombre" required>
+    <input type="email" name="correo" placeholder="Tu correo" required>
+    <input type="tel" name="telefono" placeholder="Tu teléfono" required>
+    
+    <input type="text" name="mensaje" placeholder="Sugerencia..." required>
+    
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Mi Página Web - Todos los derechos reservados</p>
+    <p>Síguenos en 
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a> | 
+      <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a id="whatsapp-float" href="https://wa.me/51901330689?text=Hola%20👋%20Quiero%20más%20información" target="_blank" rel="noopener">
+    <img class="wa-icon" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    <span class="wa-text">WhatsApp</span>
+  </a>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
